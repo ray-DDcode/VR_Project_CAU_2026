@@ -4,7 +4,13 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main_Tutorial.unity
+    guid: b6b00b4933c341d479eb2530a0d57191
+  - enabled: 1
+    path: Assets/Scenes/map_parkminkyu.unity
+    guid: dbba8df8e9eb6f64ca6ae675cee93c53
   m_configObjects:
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: deb493194ba371f4b97daa50e5e5ee8e, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: f5e3b53fda5c41a4ab0d6fbaa3f428ad, type: 2}

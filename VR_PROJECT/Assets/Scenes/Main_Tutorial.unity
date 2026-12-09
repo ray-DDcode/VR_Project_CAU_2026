@@ -5584,6 +5584,84 @@ Transform:
   m_Children: []
   m_Father: {fileID: 829599526}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1751010250
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1751010253}
+  - component: {fileID: 1751010252}
+  - component: {fileID: 1751010251}
+  m_Layer: 0
+  m_Name: GameFlow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1751010251
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1751010250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3237c83a5bb66994398db80c126807ca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  puzzles: []
+  clearRule: 0
+  finalPuzzle: {fileID: 0}
+  stageTitle: 
+  showStartMenuOnFirstScene: 1
+  ui: {fileID: 1751010252}
+  onStageCleared:
+    m_PersistentCalls:
+      m_Calls: []
+  keyboardShortcuts: 1
+--- !u!114 &1751010252
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1751010250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 234bc4e358ec6b14abceb322b8dbba87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  gameTitle: VR Lab Puzzle
+  howToPlay: 'Trigger : Pick up
+
+    A : Place     B : Switch item'
+  font: {fileID: 0}
+  distance: 1.6
+  heightOffset: -0.1
+  toastSeconds: 2.5
+  panelColor: {r: 0.07, g: 0.09, b: 0.13, a: 0.92}
+  buttonColor: {r: 0.18, g: 0.52, b: 0.92, a: 1}
+  textColor: {r: 1, g: 1, b: 1, a: 1}
+--- !u!4 &1751010253
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1751010250}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1752390159
 GameObject:
   m_ObjectHideFlags: 0
@@ -7248,3 +7326,4 @@ SceneRoots:
   - {fileID: 571752862}
   - {fileID: 150070558}
   - {fileID: 1480369067}
+  - {fileID: 1751010253}
